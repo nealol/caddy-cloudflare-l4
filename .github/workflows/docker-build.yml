@@ -14,9 +14,9 @@ on:
       - "README.md"
       - "docs/**"
       - "*.md"
-  # schedule:
-  # Run weekly to rebuild with latest base images and dependencies
-  # - cron: '0 0 * * 0'
+  schedule:
+    # Run weekly to rebuild with latest base images and dependencies
+    - cron: '0 0 * * 0'
   workflow_dispatch:
 
 env:
